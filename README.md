@@ -8,3 +8,5 @@ A **Software Engineer** with 4+ years of experience building production software
 * ✉️  You can contact me at [jessicajoseph1807@gmail.com](mailto:jessicajoseph1807@gmail.com)
 * 🤝  I'm open to collaborating on interesting projects, say hi on [Twitter](https://twitter.com/forJessica_sake) or [LinkedIn](https://www.linkedin.com/in/jessica-joseph-/)
 * ⚡  I play chess ♘ too, so feel free to challenge me on [Lichess](https://lichess.org/@/Forjessica_sake) whenever you're up for a game.
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=ForJessicaSake&theme=0)](https://git-wrapped.com/profiles/ForJessicaSake)
